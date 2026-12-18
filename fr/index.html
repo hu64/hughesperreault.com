@@ -192,7 +192,7 @@
                     <h2 class="section-title">Actualités</h2>
                     <ul class="news list-unstyled">
                         <li><span class="news-date">déc. 2026</span> <span>Notre article CLASP, sur la segmentation d'isolateurs
-                            à partir de quelques exemples pour l'inspection du réseau électrique, a été accepté à l'atelier AAAI AI2ASE.</span></li>
+                            à partir de quelques exemples pour l'inspection du réseau électrique, a été accepté à l'atelier AAAI AI2ASE (<a href="https://arxiv.org/abs/2612.22481" target="_blank">arXiv</a>).</span></li>
                         <li><span class="news-date">janv. 2026</span> <span>Arrivée à l'Institut de recherche d'Hydro-Québec
                             (IREQ) comme chercheur en IA.</span></li>
                         <li><span class="news-date">mars 2025</span> <span>Arrivée chez Haylem comme développeur principal en IA.</span></li>
@@ -224,6 +224,21 @@
 
                     <!-- Selected publications section -->
                     <h2 class="section-title">Publications choisies</h2>
+                    <div class="selected-paper row g-3 align-items-center mt-1">
+                        <div class="col-4 col-sm-3">
+                            <img src="../assets/images/papers/clasp.webp" class="img-fluid rounded selected-thumb" alt="Collage CLASP d'images de support annotées et d'une requête non annotée, avec l'isolateur segmenté par SAM 3"
+                                width="400" height="188" loading="lazy" />
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <span class="badge venue-badge">AAAI Workshop (AI2ASE)</span>
+                            <div class="publication-title">CLASP: Lightly Annotated Support Collages for Insulator Segmentation</div>
+                            <div class="publication-authors"><strong>Hughes Perreault</strong>, Guillaume Houle, Mohamed Gaha, Philippe Massicotte, Christian Buteau</div>
+                            <div class="paper-links">
+                                <a href="../assets/papers/clasp.pdf" target="_blank">pdf</a>
+                                <a href="https://arxiv.org/abs/2612.22481" target="_blank">arxiv</a>
+                            </div>
+                        </div>
+                    </div>
                     <div class="selected-paper row g-3 align-items-center mt-1">
                         <div class="col-4 col-sm-3">
                             <img src="../assets/images/papers/mobilefuse.webp" class="img-fluid rounded selected-thumb" alt="Vue d'ensemble de l'architecture MobileFuse, qui fusionne images infrarouges et visibles"
@@ -318,14 +333,17 @@
                                 Christian Buteau</div>
                             <div class="publication-conference">6<sup>e</sup> atelier annuel AAAI sur l'IA pour accélérer la science et l'ingénierie (AI2ASE), non archivé</div>
                             <div class="paper-links">
-                                <!-- TODO: add arXiv link once announced (submit/8528035) -->
+                                <a href="../assets/papers/clasp.pdf" target="_blank">pdf</a>
+                                <a href="https://arxiv.org/abs/2612.22481" target="_blank">arxiv</a>
                                 <a class="bibtex-toggle" data-bs-toggle="collapse" href="#bib-clasp" role="button" aria-expanded="false" aria-controls="bib-clasp">bibtex</a>
                             </div>
                             <pre class="collapse bibtex" id="bib-clasp">@misc{perreault2026clasp,
   title  = {{CLASP}: Lightly Annotated Support Collages for Insulator Segmentation},
   author = {Perreault, Hughes and Houle, Guillaume and Gaha, Mohamed and Massicotte, Philippe and Buteau, Christian},
   note   = {6th Annual AAAI Workshop on AI to Accelerate Science and Engineering (AI2ASE), non-archival},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2612.22481},
+  archivePrefix = {arXiv}
 }</pre>
                         </li>
                     </ol>
