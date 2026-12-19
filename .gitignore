@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Local Python environment (not used by the site)
+.venv/
+__pycache__/
+
+# Local, personal or secret configuration
+.env
+.env.*
+.mcp.json
+.claude/settings.local.json
